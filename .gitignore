@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Pendo build tracking: generated before each build, never committed
+.pendo-build
+src/pendo-build.js
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
